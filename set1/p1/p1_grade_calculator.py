@@ -1,5 +1,5 @@
 
-# Name: ESTIFANIE G. FERNANDO | Section: IV-BSIT B | Activity: P1 | Date: 2026-11-26 
+# Name: ESTIFANIE G. FERNANDO | Section: IV-BSIT B | Activity: P1 | Date: 2026-11-26
 
 def enter_grades():
     grades = []
