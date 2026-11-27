@@ -11,7 +11,7 @@ def enter_grades():
             if grades:
                 return grades
             print("Enter at least one grade.")
-            continue
+            continue 
 
         try:
             grade = float(raw)
