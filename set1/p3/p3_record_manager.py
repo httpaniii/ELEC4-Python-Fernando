@@ -1,4 +1,3 @@
-
 # Name: ESTIFANIE G. FERNANDO | Section: IV-BSIT B | Activity: P3 | Date: 2026-11-26
 
 students = []
@@ -7,28 +6,30 @@ student_keys = set()
 
 def add_student():
     name = input("Student name: ").strip()
-    key = name.strip().casefold()
+    key = name.casefold()
 
     if not name:
         print("Name cannot be blank.")
-
     elif key in student_keys:
         print("That student is already in the list.")
-
     else:
         students.append(name)
-        student_keys.add(key)  
+        student_keys.add(key)
         print(name, "added.")
 
 
 def remove_student():
     name = input("Name to remove: ").strip()
-    key = name.strip().casefold()
+    key = name.casefold()
+
+    if not name:
+        print("Name cannot be blank.")
+        return
 
     for existing in students:
         if existing.strip().casefold() == key:
             students.remove(existing)
-            student_keys.remove(key)
+            student_keys.discard(key)
             print(existing, "removed.")
             return
 
@@ -91,3 +92,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# A list preserves the entered student names and allows the program to
+# display and remove records in a stable collection. A set stores normalized
+# names so duplicate checks are fast and case-insensitive. Lists can contain
+# duplicates, while sets are intended to contain unique values. This program
+# uses the list for display values and the set to prevent duplicate entries.
