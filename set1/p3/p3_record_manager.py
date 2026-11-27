@@ -17,7 +17,7 @@ def add_student():
 
     else:
         students.append(name)
-        student_keys.add(key) 
+        student_keys.add(key)  
         print(name, "added.")
 
 
