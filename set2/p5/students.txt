@@ -1,0 +1,5 @@
+2026-001|Estifanie Fernando|BSIT IV-B|88.00
+2026-002|Alex Santos|BSIT IV-B|91.00
+2026-003|Jamie Cruz|BSIT IV-B|85.00
+2026-004|Taylor Reyes|BSIT IV-B|90.00
+2026-005|Morgan Lee|BSIT IV-B|87.00
